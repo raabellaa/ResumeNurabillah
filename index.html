@@ -1,0 +1,645 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The personal resume website of Nurabillah, a Diploma in Information Management student.">
+
+    <title>Home | Nurabillah</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- Header and Navigation -->
+<header class="header">
+    <div class="container navigation">
+
+        <div class="brand-clock">
+            <a href="index.html" class="logo">NURABILLAH.</a>
+
+            <div class="digital-clock">
+                <span class="clock-icon">◷</span>
+                <span id="liveClock">00:00:00</span>
+            </div>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+<section class="site-search">
+    <div class="search-container">
+        <form id="siteSearchForm">
+            <input
+                type="search"
+                id="siteSearchInput"
+                placeholder="Search this website..."
+                aria-label="Search website"
+                autocomplete="off"
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <div id="siteSearchResults" aria-live="polite"></div>
+    </div>
+</section>
+</header>
+
+
+
+    <!-- Main Homepage Content -->
+    <main>
+
+        <section class="hero">
+            <div class="container hero-content">
+
+                <!-- Introduction -->
+                <div class="hero-text">
+
+                    <p class="welcome-text">
+                        WELCOME TO MY PERSONAL WEBSITE
+                    </p>
+
+                    <h1>Hello, I'm <span>Nurabillah!</span></h1>
+
+                    <h2>Diploma in Information Management</h2>
+
+                    <p class="university">
+                        Universiti Teknologi MARA (UiTM)
+                    </p>
+<div class="uitm-logo-link">
+    <a href="https://www.uitm.edu.my/"
+       target="_blank"
+       rel="noopener noreferrer">
+        <img src="Logo UiTM.jpg"
+             alt="Universiti Teknologi MARA Official Website"
+             class="uitm-thumbnail">
+    </a>
+</div>
+
+                    <p class="intro">
+                        Welcome to my personal website! This website
+                        showcases my background, educational journey,
+                        experiences and personal interests.
+                    </p>
+
+                    <a href="biodata.html" class="main-button">
+                        Explore More
+                    </a>
+
+                </div>
+
+
+                <!-- Profile Picture and Music Player -->
+                <div class="hero-image home-v2-image">
+
+                    <!-- Decorative Home Illustration -->
+                    <svg class="home-v2-illustration"
+                         viewBox="0 0 420 420"
+                         xmlns="http://www.w3.org/2000/svg"
+                         aria-hidden="true">
+
+                        <!-- Background organic shapes -->
+                        <path d="M210 28 C310 15 390 100 382 210 C375 320 300 395 195 390 C90 385 25 310 32 205 C38 105 110 38 210 28Z"
+                              fill="#E9DFE9"/>
+
+                        <path d="M285 55 C355 75 390 145 365 220 C345 280 300 315 245 325 C295 270 305 200 270 145 C250 110 250 80 285 55Z"
+                              fill="#DCCEDB"/>
+
+                        <!-- Decorative orbit -->
+                        <ellipse cx="210" cy="210" rx="175" ry="125"
+                                 fill="none"
+                                 stroke="#A994AA"
+                                 stroke-width="1.5"
+                                 stroke-dasharray="5 8"
+                                 transform="rotate(-25 210 210)"/>
+
+                        <!-- Small stars -->
+                        <path d="M85 95 L91 111 L107 117 L91 123 L85 139 L79 123 L63 117 L79 111Z"
+                              fill="#8D748F"/>
+
+                        <path d="M335 95 L340 107 L352 112 L340 117 L335 129 L330 117 L318 112 L330 107Z"
+                              fill="#A994AA"/>
+
+                        <path d="M345 285 L350 297 L362 302 L350 307 L345 319 L340 307 L328 302 L340 297Z"
+                              fill="#8D748F"/>
+
+                        <!-- Decorative circles -->
+                        <circle cx="70" cy="260" r="9" fill="#B59DB5"/>
+                        <circle cx="355" cy="185" r="6" fill="#756078"/>
+                        <circle cx="125" cy="350" r="5" fill="#A994AA"/>
+
+                        <!-- Abstract leaves -->
+                        <path d="M65 180 C35 145 42 115 75 105 C95 135 90 160 65 180Z"
+                              fill="#B59DB5"/>
+
+                        <path d="M65 180 C75 145 90 130 105 125"
+                              fill="none"
+                              stroke="#756078"
+                              stroke-width="2"
+                              stroke-linecap="round"/>
+
+                        <path d="M350 350 C320 325 320 295 350 280 C370 310 370 330 350 350Z"
+                              fill="#A994AA"/>
+
+                        <path d="M350 350 C345 325 350 305 365 292"
+                              fill="none"
+                              stroke="#756078"
+                              stroke-width="2"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+
+                    <!-- Original Profile Image -->
+                    <div class="home-v2-photo-wrap">
+
+                        <img src="images/gambar profile homepage.jpeg"
+                             alt="Portrait of Nurabillah">
+
+
+                        <!-- Floating Music Player -->
+                        <div class="home-v2-music">
+
+                            <div class="music-info">
+
+                                <span class="music-icon">♫</span>
+
+                                <div>
+                                    <h3>Good Life</h3>
+                                    <p>OneRepublic</p>
+                                </div>
+
+                            </div>
+
+                            <button type="button"
+                                    id="musicButton"
+                                    class="music-play-button"
+                                    aria-label="Play music">
+                                ▶
+                            </button>
+
+                           <audio id="profileMusic" preload="metadata">
+    <source src="./music.mp3" type="audio/mpeg">
+</audio>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="home-v2-decoration">✦</span>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Introduction Section -->
+        <section class="about-section">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="small-heading">GET TO KNOW ME</p>
+
+                    <h2>Discover More About Me</h2>
+
+                    <p>
+                        Explore the different sections of my personal
+                        website to learn more about my journey.
+                    </p>
+
+                </div>
+
+
+                <div class="card-container">
+
+                    <div class="info-card">
+
+                        <h3>Biodata</h3>
+
+                        <p>
+                            Get to know more about my personal
+                            background and interests.
+                        </p>
+
+                        <a href="biodata.html">Read More →</a>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <h3>Education</h3>
+
+                        <p>
+                            Discover my educational background
+                            and academic journey.
+                        </p>
+
+                        <a href="education.html">Read More →</a>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <h3>Experience</h3>
+
+                        <p>
+                            Explore my working experiences,
+                            activities and achievements.
+                        </p>
+
+                        <a href="experience.html">Read More →</a>
+
+                    </div>
+
+
+                    <div class="info-card">
+
+                        <h3>Contact</h3>
+
+                        <p>
+                            Find my contact details and connect with me
+                            through different platforms.
+                        </p>
+
+                        <a href="contact.html">Get in Touch →</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <p>© 2026 Nurabillah. All Rights Reserved.</p>
+
+            <p>
+                This website is designed and maintained by Nurabillah
+                for academic purposes.
+            </p>
+
+            <p class="update-date">
+                Last Updated: <span id="lastUpdated">Loading...</span>
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- Last Updated Script -->
+    <script>
+
+        const today = new Date();
+
+        const dateOptions = {
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        };
+
+        document.getElementById("lastUpdated").textContent =
+            today.toLocaleDateString("en-GB", dateOptions);
+
+    </script>
+
+
+    <!-- Music Player Script -->
+    <script>
+const music = document.getElementById("profileMusic");
+const musicButton = document.getElementById("musicButton");
+console.log("Music script loaded");
+console.log("Music button:", musicButton);
+console.log("Audio file:", music.currentSrc);
+
+musicButton.addEventListener("click", async function () {
+    try {
+        if (music.paused) {
+    if (music.currentTime === 0) {
+        music.currentTime = 20;
+    }
+
+    await music.play();
+
+            musicButton.textContent = "Ⅱ";
+            musicButton.setAttribute("aria-label", "Pause music");
+
+        } else {
+            music.pause();
+
+            musicButton.textContent = "▶";
+            musicButton.setAttribute("aria-label", "Play music");
+        }
+
+    } catch (error) {
+        alert("Music playback failed: " + error.message);
+        console.error("Audio error:", error);
+    }
+});
+
+music.addEventListener("ended", function () {
+    musicButton.textContent = "▶";
+    musicButton.setAttribute("aria-label", "Play music");
+});
+</script>
+
+
+<script>
+function updateClock() {
+    const now = new Date();
+
+    const time = now.toLocaleTimeString("en-GB", {
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("liveClock").textContent = time;
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+</script>
+
+
+<!-- ACCESSIBILITY TOOLBAR -->
+
+<div class="accessibility-widget">
+
+    <button
+        type="button"
+        class="accessibility-toggle"
+        id="accessibilityToggle"
+        aria-label="Open accessibility options"
+        aria-expanded="false"
+        aria-controls="accessibilityPanel">
+        <svg xmlns="http://www.w3.org/2000/svg"
+     width="27"
+     height="27"
+     viewBox="0 0 24 24"
+     fill="none"
+     stroke="currentColor"
+     stroke-width="1.8"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     aria-hidden="true">
+    <circle cx="12" cy="5" r="2"/>
+    <path d="M10 9h4l2 5h4"/>
+    <path d="M12 9v5l3 3"/>
+    <path d="M7 12a7 7 0 1 0 12 5"/>
+</svg>
+    </button>
+
+    <div
+        class="accessibility-panel"
+        id="accessibilityPanel"
+        hidden>
+
+        <h3>Accessibility Options</h3>
+
+        <div class="accessibility-size-controls">
+            <button type="button" id="decreaseText">A−</button>
+            <button type="button" id="resetText">A</button>
+            <button type="button" id="increaseText">A+</button>
+        </div>
+
+        <button
+            type="button"
+            class="accessibility-action"
+            id="contrastToggle">
+            ◐ High Contrast
+        </button>
+
+        <button
+            type="button"
+            class="accessibility-action"
+            id="resetAccessibility">
+            ↻ Reset All
+        </button>
+
+    </div>
+</div>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const toggle = document.getElementById("accessibilityToggle");
+    const panel = document.getElementById("accessibilityPanel");
+    const decrease = document.getElementById("decreaseText");
+    const increase = document.getElementById("increaseText");
+    const resetText = document.getElementById("resetText");
+    const contrast = document.getElementById("contrastToggle");
+    const resetAll = document.getElementById("resetAccessibility");
+
+    let textScale = 1;
+
+    // Open and close accessibility panel
+    toggle.addEventListener("click", function () {
+        const isHidden = panel.hidden;
+        panel.hidden = !isHidden;
+        toggle.setAttribute("aria-expanded", isHidden);
+    });
+
+    // Change text size
+    function changeTextSize(scale) {
+
+        textScale = Math.max(0.8, Math.min(1.3, scale));
+
+        const elements = document.querySelectorAll(
+            "body *:not(script):not(style):not(svg):not(img):not(video):not(audio):not(iframe)"
+        );
+
+        elements.forEach(function (element) {
+
+            if (element.closest(".accessibility-widget")) {
+                return;
+            }
+
+            if (!element.dataset.originalFontSize) {
+                element.dataset.originalFontSize =
+                    getComputedStyle(element).fontSize;
+
+                element.dataset.originalInlineFontSize =
+                    element.style.fontSize;
+            }
+
+            const originalSize =
+                parseFloat(element.dataset.originalFontSize);
+
+            element.style.fontSize =
+                (originalSize * textScale) + "px";
+        });
+    }
+
+    // Smaller text
+    decrease.addEventListener("click", function () {
+        changeTextSize(textScale - 0.1);
+    });
+
+    // Larger text
+    increase.addEventListener("click", function () {
+        changeTextSize(textScale + 0.1);
+    });
+
+    // Reset text size
+    function resetFontSize() {
+
+        document.querySelectorAll("[data-original-font-size]")
+            .forEach(function (element) {
+
+                element.style.fontSize =
+                    element.dataset.originalInlineFontSize;
+
+                delete element.dataset.originalFontSize;
+                delete element.dataset.originalInlineFontSize;
+            });
+
+        textScale = 1;
+    }
+
+    resetText.addEventListener("click", resetFontSize);
+
+    // High contrast mode
+    contrast.addEventListener("click", function () {
+
+        document.body.classList.toggle(
+            "accessibility-high-contrast"
+        );
+
+        contrast.setAttribute(
+            "aria-pressed",
+            document.body.classList.contains(
+                "accessibility-high-contrast"
+            )
+        );
+    });
+
+    // Reset all accessibility settings
+    resetAll.addEventListener("click", function () {
+
+        resetFontSize();
+
+        document.body.classList.remove(
+            "accessibility-high-contrast"
+        );
+
+        contrast.setAttribute("aria-pressed", "false");
+    });
+
+});
+</script>
+
+<script>
+const websitePages = [
+    {
+        title: "Home",
+        url: "index.html",
+        keywords: "home homepage introduction welcome personal website nurabillah"
+    },
+    {
+        title: "Biodata",
+        url: "biodata.html",
+        keywords: "biodata about me personal information interests strengths digital skills languages"
+    },
+    {
+        title: "Education",
+        url: "education.html",
+        keywords: "education school academic qualification UPSR SPM diploma uitm dean list"
+    },
+    {
+        title: "Experience",
+        url: "experience.html",
+        keywords: "experience industrial training internship hospital tangkak medical records unit STEM club volunteer activities logistics committee treasurer"
+    },
+    {
+        title: "Family",
+        url: "family.html",
+        keywords: "family parents siblings father mother sisters family values activities motivation"
+    },
+    {
+        title: "Contact",
+        url: "contact.html",
+        keywords: "contact email whatsapp instagram tiktok social media get in touch"
+    }
+];
+
+document.getElementById("siteSearchForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const searchInput = document.getElementById("siteSearchInput");
+    const resultsContainer = document.getElementById("siteSearchResults");
+
+    const searchTerm = searchInput.value.trim().toLowerCase();
+
+    resultsContainer.innerHTML = "";
+
+    if (searchTerm === "") {
+        resultsContainer.textContent = "Please enter a keyword to search.";
+        return;
+    }
+
+    const results = websitePages.filter(function(page) {
+        return (
+            page.title.toLowerCase().includes(searchTerm) ||
+            page.keywords.toLowerCase().includes(searchTerm)
+        );
+    });
+
+    if (results.length > 0) {
+        const heading = document.createElement("p");
+        heading.textContent = "Search Results (" + results.length + "):";
+        resultsContainer.appendChild(heading);
+
+        results.forEach(function(page) {
+            const link = document.createElement("a");
+            link.href = page.url;
+            link.className = "search-result";
+
+            const title = document.createElement("strong");
+            title.textContent = page.title;
+
+            const description = document.createElement("span");
+            description.textContent = "Click to visit this page.";
+
+            link.appendChild(title);
+            link.appendChild(description);
+
+            resultsContainer.appendChild(link);
+        });
+    } else {
+        resultsContainer.textContent = "No matching pages found. Please try another keyword.";
+    }
+});
+</script>
+
+</body>
+</html>
+
