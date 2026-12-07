@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +10,6 @@
 </head>
 <body>
 
-    
 <!-- Header and Navigation -->
 <header class="header">
     <div class="container navigation">
@@ -25,9 +25,9 @@
 
         <nav>
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="biodata.html">Biodata</a></li>
-                <li><a href="education.html">Education</a></li>
+                <li><a href="education.html" class="active">Education</a></li>
                 <li><a href="experience.html">Experience</a></li>
                 <li><a href="family.html">Family</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -37,246 +37,319 @@
     </div>
 </header>
 
+<main class="education-page">
 
-    <main class="education-page">
+    <!-- EDUCATION HERO SECTION -->
+    <section class="education-hero education-hero-wallpaper">
 
-        
-<section class="education-hero education-hero-wallpaper">
+        <div class="education-wallpaper-art" aria-hidden="true">
 
-    <div class="education-wallpaper-art" aria-hidden="true">
+            <svg viewBox="0 0 1200 420"
+                 preserveAspectRatio="xMidYMid slice"
+                 xmlns="http://www.w3.org/2000/svg">
 
-        <svg viewBox="0 0 1200 420"
-             preserveAspectRatio="xMidYMid slice"
-             xmlns="http://www.w3.org/2000/svg">
+                <!-- Left decorative arches -->
+                <path d="M-30 420 V250 C-30 120 70 70 160 120
+                         C240 165 240 280 240 420"
+                      fill="none" stroke="#A994AA"
+                      stroke-width="2" opacity="0.35"/>
 
-            <!-- Left decorative arches -->
-            <path d="M-30 420 V250 C-30 120 70 70 160 120
-                     C240 165 240 280 240 420"
-                  fill="none" stroke="#A994AA"
-                  stroke-width="2" opacity="0.35"/>
+                <path d="M20 420 V270 C20 165 90 120 155 155
+                         C210 185 210 290 210 420"
+                      fill="none" stroke="#B59DB5"
+                      stroke-width="1.5" opacity="0.3"/>
 
-            <path d="M20 420 V270 C20 165 90 120 155 155
-                     C210 185 210 290 210 420"
-                  fill="none" stroke="#B59DB5"
-                  stroke-width="1.5" opacity="0.3"/>
+                <!-- Open book illustration -->
+                <g transform="translate(835 115)"
+                   fill="none" stroke="#8D748F"
+                   stroke-width="2" opacity="0.35"
+                   stroke-linecap="round" stroke-linejoin="round">
 
-            <!-- Open book illustration -->
-            <g transform="translate(835 115)"
-               fill="none" stroke="#8D748F"
-               stroke-width="2" opacity="0.35"
-               stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 35 C45 5 95 15 130 45
+                             C165 15 215 5 260 35
+                             L260 190 C215 160 165 170 130 200
+                             C95 170 45 160 0 190Z"/>
 
-                <path d="M0 35 C45 5 95 15 130 45
-                         C165 15 215 5 260 35
-                         L260 190 C215 160 165 170 130 200
-                         C95 170 45 160 0 190Z"/>
+                    <path d="M130 45 V200"/>
 
-                <path d="M130 45 V200"/>
+                    <path d="M20 65 C55 45 85 50 105 65"/>
+                    <path d="M20 90 C55 70 85 75 105 90"/>
+                    <path d="M20 115 C55 95 85 100 105 115"/>
 
-                <path d="M20 65 C55 45 85 50 105 65"/>
-                <path d="M20 90 C55 70 85 75 105 90"/>
-                <path d="M20 115 C55 95 85 100 105 115"/>
+                    <path d="M155 65 C190 45 220 50 240 65"/>
+                    <path d="M155 90 C190 70 220 75 240 90"/>
+                    <path d="M155 115 C190 95 220 100 240 115"/>
 
-                <path d="M155 65 C190 45 220 50 240 65"/>
-                <path d="M155 90 C190 70 220 75 240 90"/>
-                <path d="M155 115 C190 95 220 100 240 115"/>
+                </g>
 
-            </g>
+                <!-- Small academic stars -->
+                <g fill="none" stroke="#A994AA"
+                   stroke-width="2" opacity="0.4">
+                    <path d="M350 95 L350 125 M335 110 L365 110"/>
+                    <path d="M755 280 L755 310 M740 295 L770 295"/>
+                    <path d="M1080 315 L1080 345 M1065 330 L1095 330"/>
+                </g>
 
-            <!-- Small academic stars -->
-            <g fill="none" stroke="#A994AA"
-               stroke-width="2" opacity="0.4">
-                <path d="M350 95 L350 125 M335 110 L365 110"/>
-                <path d="M755 280 L755 310 M740 295 L770 295"/>
-                <path d="M1080 315 L1080 345 M1065 330 L1095 330"/>
-            </g>
+                <!-- Decorative circles -->
+                <circle cx="420" cy="330" r="85"
+                        fill="none" stroke="#B59DB5"
+                        stroke-width="2" opacity="0.2"/>
 
-            <!-- Decorative circles -->
-            <circle cx="420" cy="330" r="85"
-                    fill="none" stroke="#B59DB5"
-                    stroke-width="2" opacity="0.2"/>
+                <circle cx="420" cy="330" r="105"
+                        fill="none" stroke="#A994AA"
+                        stroke-width="1.5" opacity="0.2"/>
 
-            <circle cx="420" cy="330" r="105"
-                    fill="none" stroke="#A994AA"
-                    stroke-width="1.5" opacity="0.2"/>
+                <!-- Flowing lines -->
+                <path d="M700 420 C810 330 920 350 1040 420"
+                      fill="none" stroke="#B59DB5"
+                      stroke-width="2" opacity="0.3"/>
 
-            <!-- Flowing lines -->
-            <path d="M700 420 C810 330 920 350 1040 420"
-                  fill="none" stroke="#B59DB5"
-                  stroke-width="2" opacity="0.3"/>
+                <path d="M750 420 C850 360 960 370 1080 420"
+                      fill="none" stroke="#A994AA"
+                      stroke-width="1.5" opacity="0.25"/>
 
-            <path d="M750 420 C850 360 960 370 1080 420"
-                  fill="none" stroke="#A994AA"
-                  stroke-width="1.5" opacity="0.25"/>
+            </svg>
 
-        </svg>
+        </div>
 
-    </div>
+        <div class="container education-hero-content">
 
-    <div class="container education-hero-content">
+            <p class="education-label">MY ACADEMIC BACKGROUND</p>
 
-        <p class="education-label">MY ACADEMIC BACKGROUND</p>
+            <h1>Education <span>Journey.</span></h1>
 
-        <h1>Education <span>Journey.</span></h1>
+            <p>
+                Every stage of my education has contributed to my
+                personal growth, knowledge and development.
+            </p>
 
-        <p>
-            Every stage of my education has contributed to my
-            personal growth, knowledge and development.
-        </p>
+            <!-- ANCHOR LINK -->
+            <a href="#education-timeline" class="education-link">
+                Explore My Journey ↓
+            </a>
 
-        <span class="education-wallpaper-number">
-            02 — ACADEMIC JOURNEY
-        </span>
+            <span class="education-wallpaper-number">
+                02 — ACADEMIC JOURNEY
+            </span>
 
-    </div>
+        </div>
 
-</section>
+    </section>
 
+    <!-- EDUCATION TIMELINE -->
+    <section class="education-timeline-section" id="education-timeline">
 
-        <section class="education-timeline-section">
-            <div class="container">
-                <div class="education-section-heading">
-                    <p class="education-label">WHERE IT ALL BEGAN</p>
-                    <h2>My Education Journey</h2>
-                    <p>
-                        A journey of learning and growth through
-                        different stages of education.
-                    </p>
-                </div>
+        <div class="container">
 
-                <div class="education-timeline">
-
-                    <div class="education-item">
-                        <div class="education-year">2013 — 2018</div>
-                        <div class="education-marker"></div>
-                        <div class="education-detail">
-                            <p class="education-level">01 / PRIMARY EDUCATION</p>
-<img src="gambar sekolah rendah education.png"
-     alt="SK Kesang Tasek"
-     class="education-photo">
-                            <a href="https://www.google.com/maps/search/?api=1&query=SK+Kesang+Tasek+Johor"
-   target="_blank" rel="noopener noreferrer" class="education-link">
-    <strong><em>SK Kesang Tasek</em></strong>
-</a>
-                            <p>
-                                My early educational journey began here,
-                                where I developed fundamental knowledge
-                                and essential learning skills.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="education-item">
-                        <div class="education-year">2019 — 2024</div>
-                        <div class="education-marker"></div>
-                        <div class="education-detail">
-                            <p class="education-level">02 / SECONDARY EDUCATION</p>
-<img src="gambar sekolah menengah education.jpeg"
-     alt="SMA Lughatul Quran"
-     class="education-photo">
-                            <a href="https://www.google.com/maps/search/?api=1&query=SMA+Lughatul+Quran+Sungai+Mati+Johor"
-   target="_blank" rel="noopener noreferrer" class="education-link">
-    <strong><em>SMA Lughatul Quran</em></strong>
-</a>
-                            <p>
-                                This stage provided opportunities to
-                                broaden my knowledge, strengthen my
-                                academic foundation and develop myself.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="education-item">
-                        <div class="education-year">2024 — 2027</div>
-                        <div class="education-marker"></div>
-                        <div class="education-detail education-current">
-                            <p class="education-level">03 / HIGHER EDUCATION</p>
-<img src="gambar uitm diploma education.png"
-     alt="Universiti Teknologi MARA"
-     class="education-photo">
-                            <a href="https://www.google.com/maps/search/?api=1&query=UiTM+Kampus+Segamat+Johor"
-   target="_blank" rel="noopener noreferrer" class="education-link">
-    <strong><em>UiTM Cawangan Johor, Kampus Segamat</em></strong>
-</a>
-                            <p class="education-campus">
-                                Cawangan Johor, Kampus Segamat
-                            </p>
-                            <p>
-                                Currently pursuing a Diploma in
-                                Information Management, where I continue
-                                to develop my knowledge and skills in
-                                information management.
-                            </p>
-                            <span class="education-status">CURRENTLY STUDYING</span>
-                        </div>
-                    </div>
-
-                </div>
+            <div class="education-section-heading">
+                <p class="education-label">WHERE IT ALL BEGAN</p>
+                <h2>My Education Journey</h2>
+                <p>
+                    A journey of learning and growth through
+                    different stages of education.
+                </p>
             </div>
-        </section>
 
-        <section class="academic-section">
-            <div class="container">
-                <div class="academic-heading">
-                    <div>
-                        <p class="education-label">MILESTONES & RECOGNITION</p>
-                        <h2>Academic Highlights</h2>
+            <div class="education-timeline">
+
+                <!-- PRIMARY EDUCATION -->
+                <div class="education-item">
+
+                    <div class="education-year">2013 — 2018</div>
+                    <div class="education-marker"></div>
+
+                    <div class="education-detail">
+
+                        <p class="education-level">
+                            01 / PRIMARY EDUCATION
+                        </p>
+
+                        <img src="gambar sekolah rendah education.png"
+                             alt="SK Kesang Tasek"
+                             class="education-photo">
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=SK+Kesang+Tasek+Johor"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="education-link">
+                            <strong><em>SK Kesang Tasek</em></strong>
+                        </a>
+
+                        <p>
+                            My early educational journey began here,
+                            where I developed fundamental knowledge
+                            and essential learning skills.
+                        </p>
+
                     </div>
-                    <p>
-                        A reflection of my academic efforts and
-                        achievements throughout my education.
-                    </p>
                 </div>
 
-                <div class="academic-list">
+                <!-- SECONDARY EDUCATION -->
+                <div class="education-item">
 
-                    <div class="academic-row">
-                        <span class="academic-number">01</span>
-                        <div class="academic-description">
-                            <p>PRIMARY EDUCATION</p>
-                            <h3>UPSR Examination</h3>
-                        </div>
-                        <div class="academic-result">
-                            <strong>2A · 2B · 2C</strong>
-                            <span>Examination Results</span>
-                        </div>
+                    <div class="education-year">2019 — 2024</div>
+                    <div class="education-marker"></div>
+
+                    <div class="education-detail">
+
+                        <p class="education-level">
+                            02 / SECONDARY EDUCATION
+                        </p>
+
+                        <img src="gambar sekolah menengah education.jpeg"
+                             alt="SMA Lughatul Quran"
+                             class="education-photo">
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=SMA+Lughatul+Quran+Sungai+Mati+Johor"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="education-link">
+                            <strong><em>SMA Lughatul Quran</em></strong>
+                        </a>
+
+                        <p>
+                            This stage provided opportunities to
+                            broaden my knowledge, strengthen my
+                            academic foundation and develop myself.
+                        </p>
+
                     </div>
-
-                    <div class="academic-row">
-                        <span class="academic-number">02</span>
-                        <div class="academic-description">
-                            <p>SECONDARY EDUCATION</p>
-                            <h3>SPM Examination</h3>
-                        </div>
-                        <div class="academic-result">
-                            <strong>6A · 4B</strong>
-                            <span>Examination Results</span>
-                        </div>
-                    </div>
-
-                    <div class="academic-row">
-                        <span class="academic-number">03</span>
-                        <div class="academic-description">
-                            <p>HIGHER EDUCATION</p>
-                            <h3>Dean's List Award</h3>
-<p>
-        1<sup>st</sup> Semester,
-        2<sup>nd</sup> Semester and
-        3<sup>rd</sup> Semester
-    </p>
-                        </div>
-                        <div class="academic-result">
-                            <strong>3 Semesters</strong>
-                            <span>Universiti Teknologi MARA</span>
-                        </div>
-                    </div>
-
                 </div>
+
+                <!-- HIGHER EDUCATION -->
+                <div class="education-item">
+
+                    <div class="education-year">2024 — 2027</div>
+                    <div class="education-marker"></div>
+
+                    <div class="education-detail education-current">
+
+                        <p class="education-level">
+                            03 / HIGHER EDUCATION
+                        </p>
+
+                        <img src="gambar uitm diploma education.png"
+                             alt="Universiti Teknologi MARA"
+                             class="education-photo">
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=UiTM+Kampus+Segamat+Johor"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="education-link">
+                            <strong><em>UiTM Cawangan Johor, Kampus Segamat</em></strong>
+                        </a>
+
+                        <p class="education-campus">
+                            Cawangan Johor, Kampus Segamat
+                        </p>
+
+                        <p>
+                            Currently pursuing a Diploma in
+                            Information Management, where I continue
+                            to develop my knowledge and skills in
+                            information management.
+                        </p>
+
+                        <span class="education-status">
+                            CURRENTLY STUDYING
+                        </span>
+
+                    </div>
+                </div>
+
             </div>
-        </section>
+        </div>
+    </section>
 
-    </main>
+    <!-- ACADEMIC HIGHLIGHTS -->
+    <section class="academic-section">
 
+        <div class="container">
+
+            <div class="academic-heading">
+
+                <div>
+                    <p class="education-label">
+                        MILESTONES & RECOGNITION
+                    </p>
+                    <h2>Academic Highlights</h2>
+                </div>
+
+                <p>
+                    A reflection of my academic efforts and
+                    achievements throughout my education.
+                </p>
+
+            </div>
+
+            <div class="academic-list">
+
+                <!-- UPSR -->
+                <div class="academic-row">
+
+                    <span class="academic-number">01</span>
+
+                    <div class="academic-description">
+                        <p>PRIMARY EDUCATION</p>
+                        <h3>UPSR Examination</h3>
+                    </div>
+
+                    <div class="academic-result">
+                        <strong>2A · 2B · 2C</strong>
+                        <span>Examination Results</span>
+                    </div>
+
+                </div>
+
+                <!-- SPM -->
+                <div class="academic-row">
+
+                    <span class="academic-number">02</span>
+
+                    <div class="academic-description">
+                        <p>SECONDARY EDUCATION</p>
+                        <h3>SPM Examination</h3>
+                    </div>
+
+                    <div class="academic-result">
+                        <strong>6A · 4B</strong>
+                        <span>Examination Results</span>
+                    </div>
+
+                </div>
+
+                <!-- DEAN'S LIST -->
+                <div class="academic-row">
+
+                    <span class="academic-number">03</span>
+
+                    <div class="academic-description">
+
+                        <p>HIGHER EDUCATION</p>
+                        <h3>Dean's List Award</h3>
+
+                        <p>
+                            1<sup>st</sup> Semester,
+                            2<sup>nd</sup> Semester and
+                            3<sup>rd</sup> Semester
+                        </p>
+
+                    </div>
+
+                    <div class="academic-result">
+                        <strong>3 Semesters</strong>
+                        <span>Universiti Teknologi MARA</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- SITEMAP -->
 <section class="sitemap-section">
 
     <h3>Explore Other Pages</h3>
@@ -307,17 +380,28 @@
 
 </section>
 
-    <footer class="footer">
-        <div class="container">
-            <p>© 2026 Nurabillah. All Rights Reserved.</p>
-            <p>This website is designed and maintained by Nurabillah for academic purposes.</p>
-            <p class="update-date">
-                Last Updated: <span id="lastUpdated">Loading...</span>
-            </p>
-        </div>
-    </footer>
+<!-- FOOTER -->
+<footer class="footer">
 
-    <script>
+    <div class="container">
+
+        <p>© 2026 Nurabillah. All Rights Reserved.</p>
+
+        <p>
+            This website is designed and maintained by Nurabillah
+            for academic purposes.
+        </p>
+
+        <p class="update-date">
+            Last Updated: <span id="lastUpdated">Loading...</span>
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- LAST UPDATED SCRIPT -->
+<script>
     const today = new Date();
 
     const dateOptions = {
@@ -330,28 +414,26 @@
         today.toLocaleDateString("en-GB", dateOptions);
 </script>
 
-
+<!-- LIVE CLOCK SCRIPT -->
 <script>
-function updateClock() {
-    const now = new Date();
+    function updateClock() {
+        const now = new Date();
 
-    const time = now.toLocaleTimeString("en-GB", {
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-        hour12: false
-    });
+        const time = now.toLocaleTimeString("en-GB", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false
+        });
 
-    document.getElementById("liveClock").textContent = time;
-}
+        document.getElementById("liveClock").textContent = time;
+    }
 
-updateClock();
-setInterval(updateClock, 1000);
+    updateClock();
+    setInterval(updateClock, 1000);
 </script>
 
-
 <!-- ACCESSIBILITY TOOLBAR -->
-
 <div class="accessibility-widget">
 
     <button
@@ -361,21 +443,25 @@ setInterval(updateClock, 1000);
         aria-label="Open accessibility options"
         aria-expanded="false"
         aria-controls="accessibilityPanel">
+
         <svg xmlns="http://www.w3.org/2000/svg"
-     width="27"
-     height="27"
-     viewBox="0 0 24 24"
-     fill="none"
-     stroke="currentColor"
-     stroke-width="1.8"
-     stroke-linecap="round"
-     stroke-linejoin="round"
-     aria-hidden="true">
-    <circle cx="12" cy="5" r="2"/>
-    <path d="M10 9h4l2 5h4"/>
-    <path d="M12 9v5l3 3"/>
-    <path d="M7 12a7 7 0 1 0 12 5"/>
-</svg>
+             width="27"
+             height="27"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+            <circle cx="12" cy="5" r="2"/>
+            <path d="M10 9h4l2 5h4"/>
+            <path d="M12 9v5l3 3"/>
+            <path d="M7 12a7 7 0 1 0 12 5"/>
+
+        </svg>
+
     </button>
 
     <div
@@ -408,8 +494,7 @@ setInterval(updateClock, 1000);
     </div>
 </div>
 
-
-
+<!-- ACCESSIBILITY SCRIPT -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -518,5 +603,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+
 </body>
 </html>
